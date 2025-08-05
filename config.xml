@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.example.mapexplorer" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>MapExplorer</name>
+    <description>A beautiful mapping app with location services and place search</description>
+    <author email="dev@example.com" href="https://example.com">
+        MapExplorer Team
+    </author>
+    <content src="index.html" />
+    
+    <!-- Network access permissions -->
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-navigation href="https://*" />
+    
+    <!-- Platform-specific configurations -->
+    <platform name="android">
+        <preference name="android-minSdkVersion" value="22" />
+        <preference name="android-targetSdkVersion" value="33" />
+        <!-- Location permissions -->
+        <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+        <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+        <uses-feature android:name="android.hardware.location" android:required="true" />
+        <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+        <uses-feature android:name="android.hardware.location.network" android:required="false" />
+    </platform>
+    
+    <!-- Content Security Policy -->
+    <allow-navigation href="*" />
+    <access origin="*" />
+    
+    <!-- Preferences -->
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="android-minSdkVersion" value="22" />
+    <preference name="BackgroundColor" value="0xff0000ff" />
+    <preference name="HideKeyboardFormAccessoryBar" value="true" />
+    <preference name="Orientation" value="default" />
+</widget>
