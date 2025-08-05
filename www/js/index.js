@@ -320,7 +320,15 @@ class MapExplorer {
         });
         
         // Add marker
-        const marker = L.marker([lat, lng])
+        // Use a nice icon for the search result marker
+        const markerIcon = L.icon({
+            iconUrl: 'img/location.png', // Make sure this icon exists in your project
+            iconSize: [32, 40],
+            iconAnchor: [16, 40],
+            popupAnchor: [0, -36],
+        });
+
+        const marker = L.marker([lat, lng], { icon: markerIcon })
             .addTo(this.map)
             .bindPopup(name)
             .openPopup();
@@ -328,7 +336,7 @@ class MapExplorer {
         this.searchMarkers.push(marker);
         
         // Clear search input and hide results
-        document.getElementById('searchInput').value = '';
+        // document.getElementById('searchInput').value = '';
         this.hideSearchResults();
     }
     
